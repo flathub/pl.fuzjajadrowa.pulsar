@@ -65,7 +65,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/FuzjaJadrowa/Pulsar-Bridge.git
-        tag: b32
+        tag: b33
+        commit: cbf6bb530cebcb08dac49bf1b54ddd23f8ca1eb9
   - name: pulsar
     buildsystem: simple
     build-options:
@@ -84,5 +85,6 @@ modules:
       - type: git
         url: https://github.com/fuzjajadrowa/Pulsar.git
         tag: v3.2.1
+        commit: 3f752261cfd12545168c6783cb033f872606379e
       - cargo-sources.json
       - node-sources.json
